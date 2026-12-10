@@ -1,11 +1,10 @@
 # Prior Authorization Summarizer
 
-A small Streamlit app that takes a prior authorization (PA) request plus plan criteria and produces a one-page summary that flags missing documentation.
+A small Streamlit app that takes a prior authorization (PA) request including plan criteria and produces a one-page summary that flags if there is an issue with the authorization e.g. missing documentation, clinical criteria etc.
 
 > **Synthetic data only.** All members, prescribers, and cases are fabricated. No PHI. Criteria are simplified from public FDA labeling and typical public plan PA policies for demo purposes. This is decision support, not a coverage determination.
 
-**Live demo:** _add your Streamlit Community Cloud link_  
-**2-min walkthrough:** _add your Loom link_
+**Live demo:** (https://bsuganandam-priorauthorizationsummaryagent-app-oeqqtf.streamlit.app)  
 
 ## The problem
 
