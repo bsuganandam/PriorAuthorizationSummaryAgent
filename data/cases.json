@@ -1,0 +1,11 @@
+[
+ {"case_id":"PA-1001","member":"SYN-0001","age":58,"drug":"semaglutide","dx":"E11.65","specialty":"primary care","prior_therapies":[{"drug":"metformin","days":240,"outcome":"failed"}],"concurrent_meds":["lisinopril"],"labs":{"a1c":8.4},"documents":["chart_notes","a1c_lab"]},
+ {"case_id":"PA-1002","member":"SYN-0002","age":63,"drug":"semaglutide","dx":"E11.9","specialty":"primary care","prior_therapies":[{"drug":"metformin","days":180,"outcome":"intolerant"}],"concurrent_meds":[],"labs":{},"documents":["chart_notes"]},
+ {"case_id":"PA-1003","member":"SYN-0003","age":41,"drug":"semaglutide","dx":"E66.9","specialty":"primary care","prior_therapies":[],"concurrent_meds":[],"labs":{},"documents":["chart_notes"]},
+ {"case_id":"PA-1004","member":"SYN-0004","age":52,"drug":"adalimumab","dx":"M05.79","specialty":"rheumatology","prior_therapies":[{"drug":"methotrexate","days":120,"outcome":"failed"}],"concurrent_meds":[],"labs":{},"documents":["chart_notes"]},
+ {"case_id":"PA-1005","member":"SYN-0005","age":47,"drug":"adalimumab","dx":"M06.9","specialty":"rheumatology","prior_therapies":[{"drug":"methotrexate","days":30,"outcome":"intolerant"}],"concurrent_meds":["etanercept"],"labs":{},"documents":["chart_notes","tb_screening"]},
+ {"case_id":"PA-1006","member":"SYN-0006","age":67,"drug":"evolocumab","dx":"I25.10","specialty":"cardiology","prior_therapies":[{"drug":"atorvastatin","days":120,"outcome":"failed"}],"concurrent_meds":["ezetimibe"],"labs":{"ldl":92},"documents":["chart_notes","ldl_lab"]},
+ {"case_id":"PA-1007","member":"SYN-0007","age":55,"drug":"evolocumab","dx":"E78.01","specialty":"primary care","prior_therapies":[{"drug":"rosuvastatin","days":20,"outcome":"intolerant"}],"concurrent_meds":[],"labs":{},"documents":["chart_notes"]},
+ {"case_id":"PA-1008","member":"SYN-0008","age":19,"drug":"dupilumab","dx":"L20.89","specialty":"dermatology","prior_therapies":[{"drug":"triamcinolone","days":42,"outcome":"failed"}],"concurrent_meds":[],"labs":{},"documents":["chart_notes","severity_score"]},
+ {"case_id":"PA-1009","member":"SYN-0009","age":4,"drug":"dupilumab","dx":"L20.9","specialty":"pediatrics","prior_therapies":[{"drug":"triamcinolone","days":14,"outcome":"failed"}],"concurrent_meds":[],"labs":{},"documents":["chart_notes"]}
+]

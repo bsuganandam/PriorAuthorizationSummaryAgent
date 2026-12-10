@@ -1,0 +1,50 @@
+{
+  "semaglutide": {
+    "display": "Semaglutide (Ozempic)",
+    "indication": "Type 2 diabetes mellitus",
+    "dx_prefixes": ["E11"],
+    "min_age": 18,
+    "specialties": [],
+    "step_therapy": [{"label": "Metformin trial", "drugs": ["metformin"], "min_days": 90}],
+    "lab": null,
+    "exclusions": ["liraglutide", "dulaglutide", "tirzepatide", "exenatide"],
+    "required_docs": {"chart_notes": "Chart notes documenting T2DM diagnosis", "a1c_lab": "Recent HbA1c lab result"},
+    "source_note": "Simplified from FDA labeling and typical public plan PA policies (T2DM-only; weight-loss use not covered under this criteria set)."
+  },
+  "adalimumab": {
+    "display": "Adalimumab (Humira)",
+    "indication": "Rheumatoid arthritis",
+    "dx_prefixes": ["M05", "M06"],
+    "min_age": 18,
+    "specialties": ["rheumatology"],
+    "step_therapy": [{"label": "Conventional DMARD trial", "drugs": ["methotrexate", "leflunomide", "sulfasalazine"], "min_days": 90}],
+    "lab": null,
+    "exclusions": ["etanercept", "infliximab", "tofacitinib", "abatacept", "tocilizumab"],
+    "required_docs": {"chart_notes": "Chart notes with disease activity", "tb_screening": "TB screening result"},
+    "source_note": "Simplified from FDA labeling and typical public plan PA policies."
+  },
+  "evolocumab": {
+    "display": "Evolocumab (Repatha)",
+    "indication": "Hyperlipidemia / ASCVD / HeFH",
+    "dx_prefixes": ["E78.0", "I25"],
+    "min_age": 18,
+    "specialties": [],
+    "step_therapy": [{"label": "Maximally tolerated statin", "drugs": ["atorvastatin", "rosuvastatin", "simvastatin"], "min_days": 90}],
+    "lab": {"field": "ldl", "label": "LDL-C", "min": 70, "unit": "mg/dL"},
+    "exclusions": ["alirocumab", "inclisiran"],
+    "required_docs": {"chart_notes": "Chart notes (diagnosis, statin history)", "ldl_lab": "Recent LDL-C lab result"},
+    "source_note": "Simplified from FDA labeling and typical public plan PA policies."
+  },
+  "dupilumab": {
+    "display": "Dupilumab (Dupixent)",
+    "indication": "Moderate-to-severe atopic dermatitis",
+    "dx_prefixes": ["L20"],
+    "min_age": 6,
+    "specialties": ["dermatology", "allergy/immunology"],
+    "step_therapy": [{"label": "Topical corticosteroid trial", "drugs": ["triamcinolone", "clobetasol", "betamethasone", "mometasone"], "min_days": 28}],
+    "lab": null,
+    "exclusions": ["tralokinumab", "upadacitinib"],
+    "required_docs": {"chart_notes": "Chart notes", "severity_score": "BSA or IGA severity score"},
+    "source_note": "Simplified from FDA labeling and typical public plan PA policies."
+  }
+}
